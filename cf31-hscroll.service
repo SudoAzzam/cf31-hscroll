@@ -1,0 +1,16 @@
+[Unit]
+Description=Horizontal scroll for Interlink (IEI0001) touchpads (Panasonic CF-31)
+Documentation=https://github.com/SudoAzzam/cf31-hscroll
+
+[Service]
+ExecStart=/usr/local/bin/cf31-hscroll
+Restart=always
+RestartSec=2
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateNetwork=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
