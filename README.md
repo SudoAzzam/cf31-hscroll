@@ -82,6 +82,14 @@ A tray program (`windows/cf31-hscroll.cs`) watches the mouse wheel with a low-le
 are swallowed and sent again as horizontal scrolling (`WM_MOUSEHWHEEL`). No admin rights and no extra software are
 needed: it is built with the C# compiler that ships with Windows 10 and 11 (.NET Framework 4).
 
+**Quick way (prebuilt):** download `cf31-hscroll.exe` from the
+[latest release](https://github.com/SudoAzzam/cf31-hscroll/releases/latest) and run it. It sits in the tray.
+To start it at every sign-in, put it in the repo's `windows` folder and run `install.cmd` (it uses the exe as is).
+The exe is not code-signed, so Windows SmartScreen may warn: More info → Run anyway. Check it against the
+SHA-256 in the release if you like.
+
+**Build it yourself:**
+
 1. Download the repo (Code → Download ZIP) and unzip it.
 2. Open the `windows` folder and double-click **`install.cmd`**.
    It builds `cf31-hscroll.exe`, copies it to `%LOCALAPPDATA%\Programs\cf31-hscroll`, starts it, and sets it to start
