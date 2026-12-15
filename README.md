@@ -3,6 +3,8 @@
 Horizontal scrolling for the **Interlink VersaPad touchpad** in **Panasonic Toughbook CF-31 and CF-19** laptops, on
 **Linux** and **Windows**. See [Toughbook models](#toughbook-models).
 
+![Right edge scrolls up and down; bottom edge scrolls sideways with cf31-hscroll](docs/demo.gif)
+
 ## The problem
 
 The CF-31 touchpad (PNP id `IEI0001`, made by Interlink Electronics) has no Linux driver, and on Windows without
