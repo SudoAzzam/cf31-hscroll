@@ -156,6 +156,13 @@ sudo python3 -I linux/tools/record-events.py
 If the bottom and right edges send different wheel step sizes, this will work (adjust `--threshold` if needed).
 Reports for other models are welcome.
 
+## Credits
+
+- **[SudoAzzam](https://github.com/SudoAzzam)**: idea, testing on a real CF-31, owner.
+- **Claude** (Opus 5.5, Anthropic's AI model, working in Claude Code): diagnosed the touchpad (raw event recordings
+  that found the 1-step vs 2-step edges), wrote the Linux daemon, the Windows tray program, the scripts and this
+  README. Credited as co-author on every commit.
+
 ## License
 
 MIT
