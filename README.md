@@ -1,5 +1,7 @@
 # cf31-hscroll
 
+[![Release](https://img.shields.io/github/v/release/SudoAzzam/cf31-hscroll)](https://github.com/SudoAzzam/cf31-hscroll/releases/latest) [![License](https://img.shields.io/github/license/SudoAzzam/cf31-hscroll)](LICENSE) [![Downloads](https://img.shields.io/github/downloads/SudoAzzam/cf31-hscroll/total)](https://github.com/SudoAzzam/cf31-hscroll/releases) [![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-informational)](#linux) [![Toughbook](https://img.shields.io/badge/Toughbook-CF--31%20%7C%20CF--19-orange)](#toughbook-models) [![Last commit](https://img.shields.io/github/last-commit/SudoAzzam/cf31-hscroll)](https://github.com/SudoAzzam/cf31-hscroll/commits/main)
+
 Horizontal scrolling for the **Interlink VersaPad touchpad** in **Panasonic Toughbook CF-31 and CF-19** laptops, on
 **Linux** and **Windows**. See [Toughbook models](#toughbook-models).
 
