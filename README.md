@@ -80,7 +80,7 @@ Troubleshooting:
 
 > **Status: builds, not yet run on real hardware.** The Linux version is tested on a CF-31. The Windows version
 > compiles cleanly at C# 5 (the level of the compiler built into Windows) and follows the same measurements, but has
-> not been run on a CF-31 under Windows yet. Reports are welcome.
+> not been run on a CF-31 under Windows yet. Reports are welcome ([how to report](CONTRIBUTING.md)).
 
 A tray program (`windows/cf31-hscroll.cs`) watches the mouse wheel with a low-level mouse hook. 2-notch steps (±240)
 are swallowed and sent again as horizontal scrolling (`WM_MOUSEHWHEEL`). No admin rights and no extra software are
@@ -158,7 +158,7 @@ sudo python3 -I linux/tools/record-events.py
 ```
 
 If the bottom and right edges send different wheel step sizes, this will work (adjust `--threshold` if needed).
-Reports for other models are welcome.
+Reports for other models are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md) for what to check and how to send it.
 
 ## Credits
 
