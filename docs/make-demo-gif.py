@@ -14,7 +14,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 720, 380          # output size
-S = 2                    # supersampling factor
+S = int(os.environ.get("DEMO_SCALE", "2"))  # supersampling factor
 FPS = 25
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "demo.gif")
 
@@ -172,6 +172,11 @@ def r(*v):
 
 
 def frame(t, prev_pos):
+    return render(t).resize((W, H), Image.LANCZOS)
+
+
+def render(t):
+    """One frame at S times the output size (used by make-social-preview.py)."""
     mode, pos, alpha, ox, oy = state_at(t)
     img = Image.new("RGB", (W * S, H * S), BG)
     d = ImageDraw.Draw(img)
@@ -248,7 +253,7 @@ def frame(t, prev_pos):
     d.text((W * S // 2, 330 * S), cap, fill=capc, font=F_CAP, anchor="mm")
     d.text((W * S // 2, 356 * S), "Panasonic Toughbook CF-31 / CF-19  ·  Linux + Windows", fill=MUTED,
            font=F_SMALL, anchor="mm")
-    return img.resize((W, H), Image.LANCZOS)
+    return img
 
 
 def main():
